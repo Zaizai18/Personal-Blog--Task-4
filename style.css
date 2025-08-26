@@ -1,0 +1,214 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #f8f5fb;
+  color: #333;
+}
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+.blogHeader {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #a18cd1, #fbc2eb);
+  color: #fff;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+.blogHeader h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+.blogHeader p {
+  font-size: 1.1rem;
+}
+
+/* Controls: Filters + Search */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+}
+.filters button {
+  background: #e2d6f3;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #5a347e;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.filters button.active,
+.filters button:hover {
+  background: #a18cd1;
+  color: #fff;
+}
+
+.search-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.search-filter input {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+.search-filter button {
+  background: #a18cd1;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Posts Grid */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Individual Post Card */
+.post {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s;
+}
+.post:hover {
+  transform: translateY(-5px);
+}
+.post img {
+  width: 100%;
+  height: auto;   
+  object-fit: cover; 
+}
+.post-content {
+  padding: 15px;
+}
+.post-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #5a347e;
+}
+.post-content p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.post-content small {
+  display: block;
+  margin-top: 10px;
+  color: #999;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 10px;
+}
+.pagination button {
+  padding: 6px 14px;
+  border: none;
+  background: #e2d6f3;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #5a347e;
+}
+.pagination button.active {
+  background: #a18cd1;
+  color: white;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 60px;
+  background: #f2ecfa;
+  border-top: 2px solid #ddd;
+}
+.footer .social-icons {
+  margin-top: 15px;
+}
+.footer .social-icons a {
+  margin: 0 8px;
+  color: #5a347e;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer .social-icons a:hover {
+  color: #000;
+}
+
+@media screen and (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .search-filter {
+    flex-direction: row;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 8px;
+  }
+
+  .search-filter input {
+    flex: 1;
+  }
+
+  .search-filter button {
+    flex-shrink: 0;
+  }
+
+  .posts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pagination {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .pagination button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+
